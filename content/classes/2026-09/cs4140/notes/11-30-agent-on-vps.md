@@ -9,5 +9,7 @@ This will be this week's homework.
 
 Let's run through the guide I posted on the cs2010 page.
 
+https://homework.quest/classes/2026-09/cs2010/setup-vps-agent/
+
 
 

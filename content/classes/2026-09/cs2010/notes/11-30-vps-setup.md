@@ -8,6 +8,8 @@ I tried to set up an Azure server and failed last week.
 There may be a path to using Azure student credits through containers,
 but that's moderately out of scope, so we'll try an alternative.
 
+Long version: https://homework.quest/classes/2026-09/cs2010/setup-vps-agent/
+
 One provider that *does* provide free virtual servers: Oracle
 
 One that definitely provides free credits for new accounts: AWS
