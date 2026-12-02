@@ -9,3 +9,5 @@ Today: Redundancy Slides, pt1
 cord?
 - We've got our app running in a data center. What if it gets hit by a meteor?
 
+https://nattuck.github.io/cs4140-slides/redundancy-slides/#/title-slide
+
