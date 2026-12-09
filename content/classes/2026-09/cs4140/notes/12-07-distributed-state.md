@@ -1,6 +1,6 @@
 ---
-title: "cs4140 Notes: 12-01 Distributed State"
-date: "2025-11-29"
+title: "cs4140 Notes: 12-07 Distributed State"
+date: "2026-12-05"
 ---
 
 ## Where are we?
